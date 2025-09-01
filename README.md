@@ -29,3 +29,4 @@
 
 И, в заключение, какая-то ссылка [моя страница, например](URL.domain).
 
+remote_theme: pages-themes/midnight@v0.2.0
